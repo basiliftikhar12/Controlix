@@ -2352,5 +2352,311 @@
       "Application": "Corrosive chemical handling and industrial fluid control"
     },
     "slug": "ckd-teflon-chemical-resistant-valve"
+  },
+  {
+    "id": 71,
+    "name": "Phoenix Contact QUINT Power Supply 24V DC 5A (2,3-Phase)",
+    "category": "Power & Voltage Regulation",
+    "brand": "Phoenix Contact",
+    "price": "10,000 PKR",
+    "images": [
+      "images/POWER-SUPPLY/phoenix-contact/1.png",
+      "images/POWER-SUPPLY/phoenix-contact/2.jpeg"
+    ],
+    "shortDesc": "Phoenix Contact QUINT-PS/3AC/24DC/5 (2866734) three-phase DIN rail power supply with 24 V DC, 5 A output, POWER BOOST up to 7.5 A and SFB Technology.",
+    "description": "The Phoenix Contact QUINT-PS/3AC/24DC/5 is a primary-switched DIN rail power supply for industrial automation and control systems. It converts a three-phase AC supply into a regulated 24 V DC output rated at 5 A (120 W), adjustable from 18 to 29.5 V DC. POWER BOOST provides up to 7.5 A for starting demanding loads, while SFB (Selective Fuse Breaking) Technology delivers 30 A for 12 ms to trip circuit breakers quickly and selectively. Preventive function monitoring with DC OK and POWER BOOST signalling helps detect critical operating states early. Its metal housing, wide operating temperature range and industrial, marine and hazardous-location approvals make it suitable for control panels, process plants and machine building. Check the manufacturer's documentation for installation, derating and protection requirements before use.",
+    "features": [
+      "Two and Three-phase input with regulated 24 V DC, 5 A output",
+      "Adjustable output voltage from 18 to 29.5 V DC",
+      "POWER BOOST up to 7.5 A for difficult loads",
+      "SFB Technology: 30 A for 12 ms for selective breaker tripping",
+      "Continues to operate on two phases",
+      "DC OK and POWER BOOST signalling with LED indication",
+      "Parallel connection for redundancy or higher capacity, and series connection",
+      "Efficiency above 89% at nominal values",
+      "Start-up type tested at -40 °C",
+      "DIN rail mounting with pluggable screw terminals",
+      "Robust metal housing"
+    ],
+    "specs": {
+      "Model": "QUINT-PS/3AC/24DC/5",
+      "Type": "Primary-Switched DIN Rail Power Supply",
+      "Brand": "Phoenix Contact",
+      "Manufacturer": "Phoenix Contact",
+      "Country of Origin": "Thailand",
+      "Nominal Input Voltage": "3 x 400-500 V AC",
+      "Operating Input Voltage": "3 x 320-575 V AC / 2 x 360-575 V AC",
+      "DC Input Range": "450-800 V DC",
+      "Input Frequency": "45-65 Hz",
+      "Current Consumption": "3 x 0.8 A (400 V AC), 3 x 0.7 A (500 V AC)",
+      "Output Voltage": "24 V DC ±1%",
+      "Output Adjustment Range": "18-29.5 V DC",
+      "Nominal Output Current": "5 A (-25 to +60 °C)",
+      "POWER BOOST Current": "7.5 A (-25 to +40 °C, permanent)",
+      "Signal Outputs": "DC OK (active and relay contact), POWER BOOST (active)",
+      "Connection Type": "Pluggable screw connection, 0.2-2.5 mm² (AWG 20-12)",
+      "Mounting": "DIN rail NS 35 (EN 60715)",
+      "Dimensions (W x H x D)": "40 x 130 x 125 mm",
+      "Weight": "Approx. 1.02 kg",
+      "Operating Temperature": "-25 to +70 °C (derating 2.5%/K above +60 °C)",
+      "Approvals": "CE, UL, cUL, CSA, CB Scheme, DNV, ABS, LR, RINA, NK, BV, SEMI F47, Class I Div 2 Groups A-D T4A",
+      "Application": "24 V DC supply for PLCs, instrumentation, control panels and industrial automation"
+    },
+    "slug": "phoenix-contact-quint-power-supply-24v-dc-5a-2-3-phase"
+  },
+  {
+    "id": 72,
+    "name": "Diaphragm Pressure Gauge 0-15 kPa (Hastelloy C)",
+    "category": "Pressure",
+    "brand": "Stewart-Buchanan",
+    "price": "30,000",
+    "images": [
+      "images/PRESSURE/stewart-buchanan-diaphragm-gauge/1.png",
+      "images/PRESSURE/stewart-buchanan-diaphragm-gauge/2.jpeg"
+    ],
+    "shortDesc": "Stewart-Buchanan diaphragm seal pressure gauge, 0-15 kPa, with Hastelloy C wetted parts for corrosive media.",
+    "description": "This Stewart-Buchanan diaphragm seal pressure gauge is designed for low-pressure measurement from 0 to 15 kPa. Its Hastelloy C wetted parts suit many corrosive process media, while the diaphragm isolates the measuring system from the process fluid. Confirm chemical compatibility, temperature and connection requirements before use.",
+    "features": [
+      "Low-pressure range of 0-15 kPa",
+      "Hastelloy C wetted parts",
+      "Diaphragm isolation from process media",
+      "Stainless steel case and bezel",
+      "Clear white dial with black markings",
+      "Made in the UK"
+    ],
+    "specs": {
+      "Type": "Diaphragm Seal Pressure Gauge",
+      "Brand": "Stewart-Buchanan",
+      "Country of Origin": "United Kingdom",
+      "Pressure Range": "0-15 kPa (0-150 mbar)",
+      "Wetted Parts": "Hastelloy C",
+      "Case Material": "Stainless Steel",
+      "Window": "Safety Glass",
+      "Connection Type": "Flanged",
+      "Application": "Low-pressure measurement of corrosive media"
+    },
+    "slug": "diaphragm-pressure-gauge-0-15-kpa-hastelloy-c"
+  },
+  {
+    "id": 73,
+    "name": "PT-100 RTD Probe Type with Braided Cable",
+    "category": "Temperature",
+    "brand": "Omron",
+    "price": "3,000",
+    "images": [
+      "images/TEMPERATURE/temperature-sensor-probe/1.png",
+      "images/TEMPERATURE/temperature-sensor-probe/2.jpeg"
+    ],
+    "shortDesc": "Temperature sensor probe with a metal sheath, spring strain relief, braided cable and fork terminals.",
+    "description": "This temperature sensor probe is designed for industrial temperature measurement and control. It has a metal sensing tip, a spring guard that protects the cable joint from sharp bending, and a metal braided cable for added mechanical protection. Fork terminals allow easy connection to temperature controllers and indicators. It is available in several tip sizes.",
+    "features": [
+      "Metal probe for durability",
+      "Spring strain relief to protect the cable joint",
+      "Metal braided cable resists abrasion",
+      "Fork terminals for easy wiring",
+      "Available in multiple tip sizes"
+    ],
+    "specs": {
+      "Type": "Temperature Sensor Probe",
+      "Sensor Type": "RTD (PT-100)",
+      "Tip Size": "",
+      "Cable Length": "",
+      "Cable Type": "Metal Braided",
+      "Termination": "Fork Terminals",
+      "Application": "Ovens, moulding and packaging machines, and general industrial heating"
+    },
+    "slug": "pt-100-rtd-probe-type-with-braided-cable"
+  },
+  {
+    "id": 74,
+    "name": "PTFE Manual Chemical Valve CKD MMD50-25-25",
+    "category": "Flow",
+    "brand": "CKD",
+    "price": "8,000",
+    "images": [
+      "images/FLOW/ckd-mmd50-25-25/1.png",
+      "images/FLOW/ckd-mmd50-25-25/2.jpeg"
+    ],
+    "shortDesc": "CKD MMD50-25-25 manual valve for chemical liquid lines and threaded union fittings. Made in Japan.",
+    "description": "The CKD MMD50-25-25 is a manual valve for chemical liquid handling in industrial process lines. Its large 25 mm size suits higher-flow lines, and the threaded union nuts help with installation and removal. Confirm material compatibility, pressure, temperature and connection dimensions for your application before ordering.",
+    "features": [
+      "Manual operation",
+      "Designed for chemical liquid lines",
+      "Large 25 mm size",
+      "Threaded union fittings",
+      "Made in Japan by CKD Corporation"
+    ],
+    "specs": {
+      "Model": "MMD50-25-25",
+      "Type": "Manual Valve for Chemical Liquids",
+      "Brand": "CKD",
+      "Country of Origin": "Japan",
+      "Orifice Size": "25 mm",
+      "Body Material": "PTFE",
+      "Application": "Chemical liquid handling and process piping"
+    },
+    "slug": "ptfe-manual-chemical-valve-ckd-mmd50-25-25"
+  },
+  {
+    "id": 75,
+    "name": "Thermocouple Type K, 0-1200 °C (16 mm x 4 inch)",
+    "category": "Temperature",
+    "brand": "Generic",
+    "price": "6,500 PKR",
+    "images": [
+      "images/TEMPERATURE/thermocouple-16mm/1.jpeg"
+    ],
+    "shortDesc": "Mineral insulated Type K thermocouple, 0-1200 °C range, with 16 mm diameter and 4 inch tip length.",
+    "description": "This mineral insulated thermocouple is designed for high-temperature measurement in furnaces, kilns, boilers and industrial process equipment. The compacted mineral insulation separates the conductors from the metal sheath and helps resist vibration and thermal stress. It has a 4 inch (about 102 mm) tip length and a 16 mm diameter. Select the sheath material to suit the operating temperature and atmosphere.",
+    "features": [
+      "Temperature range of 0-1200 °C",
+      "Robust 16 mm diameter",
+      "4 inch tip length",
+      "Resistant to vibration and thermal stress",
+      "Connects to temperature controllers, indicators and PLC inputs"
+    ],
+    "specs": {
+      "Type": "Mineral Insulated Thermocouple",
+      "Thermocouple Type": "K",
+      "Temperature Range": "0-1200 °C",
+      "Tip Length": "4 inch (101.6 mm)",
+      "Diameter": "16 mm",
+      "Sheath Material": "",
+      "Junction Type": "",
+      "Application": "Furnaces, kilns, boilers and high-temperature processes"
+    },
+    "slug": "thermocouple-type-k-0-1200-c-16-mm-x-4-inch"
+  },
+  {
+    "id": 76,
+    "name": "Diaphragm Pressure Gauge 0-1 bar Budenberg (Tantalum Protected)",
+    "category": "Pressure",
+    "brand": "Budenberg",
+    "price": "15,000",
+    "images": [
+      "images/PRESSURE/budenberg-diaphragm-gauge-0-1bar/1.png"
+    ],
+    "shortDesc": "Budenberg diaphragm pressure gauge, 0-1 bar, with tantalum protected diaphragm and screwed bottom connection.",
+    "description": "This Budenberg diaphragm pressure gauge measures low pressure from 0 to 1 bar. Its tantalum protected diaphragm offers strong resistance to many corrosive media and isolates the gauge movement from the process. The clear dial and screwed bottom connection suit chemical and process plant installations. Confirm media compatibility, temperature and thread size before use.",
+    "features": [
+      "0-1 bar measuring range",
+      "Tantalum protected diaphragm",
+      "Diaphragm isolation from process media",
+      "Large, easy-to-read dial",
+      "Screwed bottom connection"
+    ],
+    "specs": {
+      "Type": "Diaphragm Pressure Gauge",
+      "Brand": "Budenberg",
+      "Country of Origin": "United Kingdom",
+      "Pressure Range": "0-1 bar",
+      "Diaphragm Protection": "Tantalum",
+      "Connection Type": "Screwed, male thread, bottom entry",
+      "Thread Size": "1/2 inch",
+      "Condition": "Used",
+      "Application": "Low-pressure measurement of corrosive media"
+    },
+    "slug": "diaphragm-pressure-gauge-0-1-bar-budenberg-tantalum-protected"
+  },
+  {
+    "id": 77,
+    "name": "Thermocouple with Thermowell and Terminal Head",
+    "category": "Temperature",
+    "brand": "Generic",
+    "price": "PKR 10,000",
+    "images": [
+      "images/TEMPERATURE/thermocouple/1.png",
+      "images/TEMPERATURE/thermocouple/2.jpeg",
+      "images/TEMPERATURE/thermocouple/3.jpeg",
+      "images/TEMPERATURE/thermocouple/4.jpeg"
+    ],
+    "shortDesc": "Type K industrial thermocouple with metal thermowell and terminal head, available in 18, 23 and 32 inch lengths.",
+    "description": "This Type K industrial thermocouple is built for temperature measurement in furnaces, boilers, kilns, ducts and process equipment. A metal thermowell protects the sensing element from mechanical damage and harsh process conditions, while the metal terminal head provides a secure wiring point with cable entry. It is available in three lengths: 18 inch for PKR 10,000, 23 inch for PKR 13,000 and 32 inch for PKR 17,000.",
+    "features": [
+      "Metal thermowell protects the sensing element",
+      "Metal terminal head with screw cap and retaining chain",
+      "Side cable entry for field wiring",
+      "Rigid construction for industrial use",
+      "Available in 18, 23 and 32 inch lengths",
+      "Connects to temperature controllers, indicators, transmitters and PLC inputs"
+    ],
+    "specs": {
+      "Type": "Thermocouple with Thermowell",
+      "Thermocouple Type": "K",
+      "Available Lengths": "18, 23 and 32 inch",
+      "Head Type": "Metal terminal head",
+      "Application": "Furnaces, boilers, kilns, ducts and industrial process equipment"
+    },
+    "slug": "thermocouple-with-thermowell-and-terminal-head"
+  },
+  {
+    "id": 78,
+    "name": "Omron Single-Phase Power Controller 20A",
+    "category": "Power & Voltage Regulation",
+    "brand": "Omron",
+    "price": "10,000 PKR",
+    "images": [
+      "images/POWER/omron-g3px/1.png",
+      "images/POWER/omron-g3px/2.jpeg"
+    ],
+    "shortDesc": "Omron G3PX-220EUN 20 A single-phase phase-control power controller with 4-20 mA input, base-up and soft-start functions.",
+    "description": "The Omron G3PX-220EUN is a single-phase AC power controller that uses phase control to regulate power to resistive loads and heaters. It accepts a 4-20 mA signal from a temperature controller, a voltage ON/OFF input or manual setting. Front adjusters set base-up, duty and soft-start time, and a level indicator shows output status. The replaceable G32X-A20 power device cartridge simplifies maintenance. It is suited to furnaces, ovens, moulding machines and other electric heating systems.",
+    "features": [
+      "Phase control for precise temperature regulation",
+      "Up to 20 A single-phase load current",
+      "4-20 mA, voltage ON/OFF and manual control inputs",
+      "Adjustable base-up, duty and soft-start time",
+      "Power and level indicators",
+      "Made in Japan"
+    ],
+    "specs": {
+      "Model": "G3PX-220EUN",
+      "Type": "Single-Phase AC Power Controller",
+      "Brand": "Omron",
+      "Country of Origin": "Japan",
+      "Rated Voltage": "100/110 VAC or 200/220 VAC, 50/60 Hz",
+      "Load Current": "1-20 A (at 40 °C)",
+      "Applicable Load": "Resistive loads and heaters only",
+      "Control Input": "4-20 mA DC (1-5 V DC)",
+      "ON/OFF Input": "5-24 V DC",
+      "External Duty Setting": "3 kΩ variable resistor",
+      "Output Adjustment Range": "0-95%",
+      "Base-up Range": "0-90%",
+      "Soft-start Time": "Approx. 0.5-10 s",
+      "Power Cartridge": "G32X-A20",
+      "Operating Temperature": "-25 to +65 °C (derate current as temperature rises)",
+      "Weight": "Approx. 1.1 kg"
+    },
+    "slug": "omron-single-phase-power-controller-20a"
+  },
+  {
+    "id": 79,
+    "name": "Teflon Coated Thermocouple 4 mm x 11 ft",
+    "category": "Temperature",
+    "brand": "Generic",
+    "price": "10,000 PKR",
+    "images": [
+      "images/TEMPERATURE/teflon-coated-thermocouple/2.jpeg"
+    ],
+    "shortDesc": "Teflon coated thermocouple with 4 mm tube diameter and 11 ft length for use in corrosive and chemical environments.",
+    "description": "This Teflon coated thermocouple is designed for temperature measurement in chemical baths, plating and etching tanks and other corrosive environments. Its 4 mm Teflon tube protects the sensing wires from chemicals and moisture, and its flexible construction allows easy routing through tight or awkward spaces. It has an overall length of 11 ft (about 3.35 m). Confirm chemical compatibility and temperature limits before use.",
+    "features": [
+      "Teflon protective tube resists many corrosive chemicals",
+      "4 mm tube diameter",
+      "11 ft (3.35 m) length",
+      "Flexible and easy to route",
+      "Protects the sensing wires from moisture",
+      "Suited to chemical, plating and etching tanks"
+    ],
+    "specs": {
+      "Type": "Teflon Coated Thermocouple",
+      "Thermocouple Type": "",
+      "Tube Diameter": "4 mm",
+      "Length": "11 ft (3.35 m)",
+      "Protection Material": "Teflon",
+      "Temperature Range": "",
+      "Application": "Chemical baths, plating and etching tanks, corrosive liquids"
+    },
+    "slug": "teflon-coated-thermocouple-4-mm-x-11-ft"
   }
 ]
