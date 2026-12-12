@@ -2409,7 +2409,7 @@
     "name": "Diaphragm Pressure Gauge 0-15 kPa (Hastelloy C)",
     "category": "Pressure",
     "brand": "Stewart-Buchanan",
-    "price": "30,000",
+    "price": "30,000 PKR",
     "images": [
       "images/PRESSURE/stewart-buchanan-diaphragm-gauge/1.png",
       "images/PRESSURE/stewart-buchanan-diaphragm-gauge/2.jpeg"
@@ -2442,7 +2442,7 @@
     "name": "PT-100 RTD Probe Type with Braided Cable",
     "category": "Temperature",
     "brand": "Omron",
-    "price": "3,000",
+    "price": "3,000 PKR",
     "images": [
       "images/TEMPERATURE/temperature-sensor-probe/1.png",
       "images/TEMPERATURE/temperature-sensor-probe/2.jpeg"
@@ -2532,7 +2532,7 @@
     "name": "Diaphragm Pressure Gauge 0-1 bar Budenberg (Tantalum Protected)",
     "category": "Pressure",
     "brand": "Budenberg",
-    "price": "15,000",
+    "price": "15,000 PKR",
     "images": [
       "images/PRESSURE/budenberg-diaphragm-gauge-0-1bar/1.png"
     ],
