@@ -2358,7 +2358,7 @@
     "name": "Phoenix Contact QUINT Power Supply 24V DC 5A (2,3-Phase)",
     "category": "Power & Voltage Regulation",
     "brand": "Phoenix Contact",
-    "price": "10,000 PKR",
+    "price": "PKR 10,000",
     "images": [
       "images/POWER-SUPPLY/phoenix-contact/1.png",
       "images/POWER-SUPPLY/phoenix-contact/2.jpeg"
@@ -2409,7 +2409,7 @@
     "name": "Diaphragm Pressure Gauge 0-15 kPa (Hastelloy C)",
     "category": "Pressure",
     "brand": "Stewart-Buchanan",
-    "price": "30,000 PKR",
+    "price": "PKR 30,000",
     "images": [
       "images/PRESSURE/stewart-buchanan-diaphragm-gauge/1.png",
       "images/PRESSURE/stewart-buchanan-diaphragm-gauge/2.jpeg"
@@ -2442,7 +2442,7 @@
     "name": "PT-100 RTD Probe Type with Braided Cable",
     "category": "Temperature",
     "brand": "Omron",
-    "price": "3,000 PKR",
+    "price": "PKR 3,000",
     "images": [
       "images/TEMPERATURE/temperature-sensor-probe/1.png",
       "images/TEMPERATURE/temperature-sensor-probe/2.jpeg"
@@ -2472,7 +2472,7 @@
     "name": "PTFE Manual Chemical Valve CKD MMD50-25-25",
     "category": "Flow",
     "brand": "CKD",
-    "price": "8,000",
+    "price": "PKR 8,000",
     "images": [
       "images/FLOW/ckd-mmd50-25-25/1.png",
       "images/FLOW/ckd-mmd50-25-25/2.jpeg"
@@ -2502,7 +2502,7 @@
     "name": "Thermocouple Type K, 0-1200 °C (16 mm x 4 inch)",
     "category": "Temperature",
     "brand": "Generic",
-    "price": "6,500 PKR",
+    "price": "PKR 6,500",
     "images": [
       "images/TEMPERATURE/thermocouple-16mm/1.jpeg"
     ],
@@ -2532,7 +2532,7 @@
     "name": "Diaphragm Pressure Gauge 0-1 bar Budenberg (Tantalum Protected)",
     "category": "Pressure",
     "brand": "Budenberg",
-    "price": "15,000 PKR",
+    "price": "PKR 15,000",
     "images": [
       "images/PRESSURE/budenberg-diaphragm-gauge-0-1bar/1.png"
     ],
@@ -2594,7 +2594,7 @@
     "name": "Omron Single-Phase Power Controller 20A",
     "category": "Power & Voltage Regulation",
     "brand": "Omron",
-    "price": "10,000 PKR",
+    "price": "PKR 10,000",
     "images": [
       "images/POWER/omron-g3px/1.jpeg",
       "images/POWER/omron-g3px/2.jpeg"
@@ -2634,7 +2634,7 @@
     "name": "Teflon Coated Thermocouple 4 mm x 11 ft",
     "category": "Temperature",
     "brand": "Generic",
-    "price": "10,000 PKR",
+    "price": "PKR 10,000",
     "images": [
       "images/TEMPERATURE/teflon-coated-thermocouple/2.jpeg"
     ],
