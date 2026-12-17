@@ -2156,10 +2156,10 @@
   },
   {
     "id": 67,
-    "name": "PT100 3-Wire RTD Temperature Sensor - 35ft Explosion Proof Cable",
+    "name": "PT1000 3-Wire RTD Temperature Sensor - 35ft Explosion Proof Cable",
     "category": "Temperature",
     "brand": "Generic",
-    "price": "PKR 35,000",
+    "price": "PKR 30,000",
     "images": [
       "images/TEMPERATURE/pt100-rtd-3wire-35ft/1.jpeg",
       "images/TEMPERATURE/pt100-rtd-3wire-35ft/2.jpeg"
@@ -2184,7 +2184,7 @@
       "Termination": "Fork terminal connectors",
       "Application": "Industrial process temperature measurement, hazardous areas"
     },
-    "slug": "pt100-3-wire-rtd-temperature-sensor-35ft-explosion-proof-cable"
+    "slug": "pt1000-3-wire-rtd-temperature-sensor-35ft-explosion-proof-cable"
   },
   {
     "id": 68,
@@ -2658,5 +2658,275 @@
       "Application": "Chemical baths, plating and etching tanks, corrosive liquids"
     },
     "slug": "teflon-coated-thermocouple-4-mm-x-11-ft"
+  },
+  {
+    "id": 80,
+    "name": "HART Temperature Transmitter ABB TTF300 with Display",
+    "category": "Temperature",
+    "brand": "ABB",
+    "price": "PKR 35,000",
+    "images": [
+      "images/TEMPERATURE/abb-ttf300/1.jpg",
+      "images/TEMPERATURE/abb-ttf300/2.jpeg",
+      "images/TEMPERATURE/abb-ttf300/3.jpeg"
+    ],
+    "shortDesc": "ABB TTF300 two-wire field-mount temperature transmitter with 4-20 mA HART output, configured for Pt100 3-wire, 0-100 °C.",
+    "description": "The ABB TTF300 is a field-mount temperature transmitter that converts a temperature sensor signal into a 4-20 mA output with HART communication. It has universal sensor inputs for RTDs, thermocouples, resistance and millivolt signals, and its two-wire design is powered from the 4-20 mA loop (11-30 V DC). This unit is configured for one Pt100 3-wire sensor over 0-100 °C, and the range and sensor type can be reconfigured over HART. Its weatherproof IP66/IP67 housing suits process plants, utilities and outdoor installations. Check the sensor type, range and loop power before installation.",
+    "features": [
+      "4-20 mA output with HART communication",
+      "Universal input for RTD, thermocouple, resistance and mV signals",
+      "Currently configured for Pt100 3-wire, 0-100 °C",
+      "Two-wire loop-powered design (11-30 V DC)",
+      "IP66/IP67 field housing",
+      "Wire break and sensor diagnostics",
+      "Configurable over HART",
+      "Made in Germany by ABB"
+    ],
+    "specs": {
+      "Model": "TTF300",
+      "Order Code": "TTF300-H5C2H",
+      "Type": "Field-Mount Temperature Transmitter",
+      "Brand": "ABB",
+      "Country of Origin": "Germany",
+      "Output Signal": "4-20 mA, HART",
+      "Supply Voltage": "11-30 V DC (two-wire, loop powered)",
+      "Input Type": "RTD, thermocouple, resistance, mV",
+      "Current Configuration": "1 x Pt100, 3-wire, 0-100 °C",
+      "Accuracy": "0.1% (typical, per ABB)",
+      "Protection Rating": "IP66 / IP67",
+      "Display": "",
+      "Condition": "Used",
+      "Application": "Process temperature measurement with PT100 or thermocouple sensors"
+    },
+    "slug": "hart-temperature-transmitter-abb-ttf300-with-display"
+  },
+  {
+    "id": 81,
+    "name": "HART Temperature Transmitter Rosemount 248 ",
+    "category": "Temperature",
+    "brand": "Chinese",
+    "price": "PKR 18,000",
+    "images": [
+      "images/TEMPERATURE/rosemount-248-hart/1.png"
+    ],
+    "shortDesc": "Rosemount 248 single-channel head-mount temperature transmitter with 4-20 mA HART output, configured for Pt100 4-wire, 0-100 °C.",
+    "description": "The Rosemount 248 is a compact head-mount temperature transmitter for single-point temperature measurement. It converts the signal from an RTD, thermocouple, millivolt or resistance sensor into a 4-20 mA output with HART communication. This unit is configured for a Pt100 (.385) 4-wire sensor over 0-100 °C, and the sensor type and range can be changed through HART configuration. It is loop-powered from 12-42.4 V DC and fits in a standard DIN B connection head, close to the sensor. Check the sensor type, range and loop power before installation.",
+    "features": [
+      "4-20 mA output with HART communication",
+      "Single-channel universal input for RTD, thermocouple, mV and ohm signals",
+      "Currently configured for Pt100 4-wire, 0-100 °C",
+      "Loop-powered, 12-42.4 V DC supply",
+      "Compact head-mount design that fits a DIN B connection head",
+      "Sensor matching with Callendar-Van Dusen constants for improved accuracy",
+      "Configurable over HART",
+      "Made by Rosemount (Emerson)"
+    ],
+    "specs": {
+      "Model": "248HANAN0NS",
+      "Series": "Rosemount 248",
+      "Type": "Head-Mount Temperature Transmitter",
+      "Brand": "Rosemount",
+      "Manufacturer": "Emerson",
+      "Output Signal": "4-20 mA, HART",
+      "Supply Voltage": "12-42.4 V DC (loop powered)",
+      "Input Type": "RTD, thermocouple, mV, ohm (single sensor)",
+      "Current Configuration": "Pt100 (.385), 4-wire, 0-100 °C",
+      "Mounting": "Head mount, DIN B connection head",
+      "Condition": "",
+      "Application": "Single-point process temperature measurement"
+    },
+    "slug": "hart-temperature-transmitter-rosemount-248"
+  },
+  {
+    "id": 82,
+    "name": "DC MCCB 100A 2-Pole 1000V DC Breaker",
+    "category": "Power & Voltage Regulation",
+    "brand": "LS Electric",
+    "price": "PKR 7,500",
+    "images": [
+      "images/POWER/ls-susol-tsd250n-100a-dc/1.webp",
+      "images/POWER/ls-susol-tsd250n-100a-dc/2.jpeg",
+      "images/POWER/ls-susol-tsd250n-100a-dc/3.jpeg",
+      "images/POWER/ls-susol-tsd250n-100a-dc/4.jpeg"
+    ],
+    "shortDesc": "LS Susol TSD250N DC molded case circuit breaker, 100 A, 2-pole, rated 1000 V DC with 20 kA breaking capacity.",
+    "description": "The LS Electric Susol TSD250N is a molded case circuit breaker (MCCB) designed for DC systems such as solar PV installations, battery banks, UPS and data-centre DC distribution. This unit is a 2-pole breaker with a 100 A rated current and a rated operational voltage of 1000 V DC. It has a rated breaking capacity (Icu) of 20 kA and an Ics of 100% of Icu. The fixed thermal-magnetic trip unit gives overload and short-circuit protection, with a magnetic trip setting of 600 A. It is DC-rated and polarity-marked, so wire the line and load sides exactly as shown on the front label.",
+    "features": [
+      "Designed for DC systems such as solar PV, batteries and UPS",
+      "100 A rated current, 2-pole",
+      "1000 V DC rated operational voltage",
+      "20 kA rated breaking capacity (Icu), Ics = 100% Icu",
+      "Fixed thermal-magnetic trip unit (FTU)",
+      "Rated insulation voltage 1500 V, impulse withstand 8 kV",
+      "Push-to-trip test button",
+      "Complies with IEC 60947-2",
+      "Susol series by LS Electric"
+    ],
+    "specs": {
+      "Model": "TSD250N",
+      "Series": "Susol DC MCCB",
+      "Type": "DC Molded Case Circuit Breaker (MCCB)",
+      "Brand": "LS Electric",
+      "Frame Size": "250 AF",
+      "Rated Current (In)": "100 A (at 40 °C)",
+      "Number of Poles": "2",
+      "Rated Operational Voltage (Ue)": "1000 V DC",
+      "Rated Insulation Voltage (Ui)": "1500 V",
+      "Rated Impulse Withstand Voltage (Uimp)": "8 kV",
+      "Breaking Capacity (Icu)": "20 kA",
+      "Service Breaking Capacity (Ics)": "100% of Icu",
+      "Trip Unit": "FTU (fixed thermal-magnetic)",
+      "Magnetic Trip (Ii)": "600 A",
+      "Utilization Category": "A",
+      "Standard": "IEC 60947-2",
+      "Polarity": "Polarity sensitive, follow the line/load marking",
+      "Condition": "",
+      "Application": "Solar PV, battery systems, UPS and DC power distribution"
+    },
+    "slug": "dc-mccb-100a-2-pole-1000v-dc-breaker"
+  },
+  {
+    "id": 83,
+    "name": "AC/DC MCCB 63A 4-Pole General Electric circuit breaker",
+    "category": "Power & Voltage Regulation",
+    "brand": "GE",
+    "price": "PKR 8,000",
+    "images": [
+      "images/POWER/ge-record-plus-fd63-63/1.jpeg",
+      "images/POWER/ge-record-plus-fd63-63/2.jpeg",
+      "images/POWER/ge-record-plus-fd63-63/3.jpeg",
+      "images/POWER/ge-record-plus-fd63-63/4.jpeg",
+      "images/POWER/ge-record-plus-fd63-63/5.jpeg"
+    ],
+    "shortDesc": "GE Record Plus FD63 molded case circuit breaker, 63 A, 4-pole, with adjustable thermal-magnetic trip unit (50-63 A) and 50 kA breaking capacity at 415 V AC.",
+    "description": "The GE Record Plus FD63 is a molded case circuit breaker (MCCB) for protecting industrial and commercial AC distribution circuits. This model, FDN436TD063ED, is rated 63 A with an adjustable thermal-magnetic (LTMD) trip unit. The thermal overload setting can be adjusted from 50 to 63 A, and the magnetic trip is set at 630 A. It has a rated insulation voltage of 750 V and a breaking capacity of 50 kA at 400/415 V AC and 85 kA at 230/240 V AC. It is also rated for DC use, at 250 V DC (1 pole) and 500 V DC (2 poles in series), each at 40 kA. It complies with IEC 60947-2 and includes a push-to-trip test button. Confirm the voltage, current and pole configuration for your installation before use.",
+    "features": [
+      "63 A rated current, 4-pole with neutral",
+      "Adjustable thermal overload setting from 50 to 63 A",
+      "Magnetic trip fixed at 630 A (10 x In)",
+      "50 kA breaking capacity at 400/415 V AC, 85 kA at 230/240 V AC",
+      "Also rated for DC: 40 kA at 250 V DC (1 pole) and 500 V DC (2 poles)",
+      "Rated insulation voltage of 750 V",
+      "Push-to-trip test button",
+      "Complies with IEC 60947-2",
+      "Record Plus series from GE"
+    ],
+    "specs": {
+      "Model": "FDN436TD063ED",
+      "Series": "Record Plus FD63",
+      "Type": "Molded Case Circuit Breaker (MCCB)",
+      "Brand": "GE",
+      "Rated Current (In)": "63 A (at 40 °C)",
+      "Number of Poles": "4",
+      "Trip Unit": "LTMD (thermal-magnetic)",
+      "Thermal Setting (Ir)": "50-63 A (adjustable)",
+      "Magnetic Trip (Im)": "630 A",
+      "Rated Insulation Voltage (Ui)": "750 V",
+      "Breaking Capacity (Icu/Ics) 230/240 V AC": "85 kA",
+      "Breaking Capacity (Icu/Ics) 400/415 V AC": "50 kA",
+      "Breaking Capacity (Icu/Ics) 440 V AC": "30 kA",
+      "Breaking Capacity (Icu/Ics) 500 V AC": "22 kA",
+      "Breaking Capacity (Icu/Ics) 690 V AC": "8/4 kA",
+      "Breaking Capacity (Icu/Ics) DC": "40 kA at 250 V DC (1 pole), 40 kA at 500 V DC (2 poles)",
+      "Utilization Category": "A",
+      "Standard": "IEC 60947-2",
+      "Frequency": "50/60 Hz",
+      "Condition": "",
+      "Application": "Protection of industrial and commercial power distribution circuits"
+    },
+    "slug": "ac-dc-mccb-63a-4-pole-general-electric-circuit-breaker"
+  },
+  {
+    "id": 84,
+    "name": "6-Channel RTD Input to RS-485 Converter",
+    "category": "Temperature",
+    "brand": "ICP DAS",
+    "price": "PKR 7,000",
+    "images": [
+      "images/TEMPERATURE/icpdas-i-7015/1.jpeg",
+      "images/TEMPERATURE/icpdas-i-7015/2.jpeg"
+    ],
+    "shortDesc": "ICP DAS I-7015 6-channel RTD input data acquisition module with RS-485 (DCON) interface, supporting Pt100, Pt1000, Ni120 and Cu RTD sensors.",
+    "description": "The ICP DAS I-7015 is a 6-channel RTD input module for measuring temperature with RTD sensors. Each channel can be configured individually for a different sensor type, including Pt100, Pt1000, Ni120, Cu100 and Cu1000, and for 2-wire or 3-wire connection. It has 16-bit resolution, open-wire detection and 3000 VDC intra-module isolation. It communicates over RS-485 using the DCON protocol and connects to a PC, PLC or SCADA system through a suitable RS-485 converter. The compact DIN-rail design suits control panels, building automation and factory monitoring. Check the sensor types and input ranges set on the module before use.",
+    "features": [
+      "6 RTD input channels",
+      "Supports Pt100, Pt1000, Ni120, Cu100 and Cu1000 sensors",
+      "Individual channel sensor configuration",
+      "2-wire and 3-wire RTD connection",
+      "16-bit resolution with ±0.05% accuracy",
+      "Open-wire detection",
+      "RS-485 interface with DCON protocol, 1200-115200 bps",
+      "3000 VDC intra-module isolation and 4 kV ESD protection",
+      "Wide operating temperature range of -25 to +75 °C",
+      "DIN-rail mounting, powered from 10-30 V DC"
+    ],
+    "specs": {
+      "Model": "I-7015",
+      "Type": "6-Channel RTD Input Module",
+      "Brand": "ICP DAS",
+      "Input Channels": "6",
+      "Sensor Types": "Pt100, Pt1000, Ni120, Cu100, Cu1000",
+      "Wire Connection": "2-wire / 3-wire",
+      "Resolution": "16-bit",
+      "Accuracy": "±0.05% of FSR",
+      "Sampling Rate": "12 Hz (total)",
+      "Overvoltage Protection": "120 VDC",
+      "Open Wire Detection": "Yes",
+      "Communication": "RS-485, DCON protocol",
+      "Baud Rate": "1200-115200 bps",
+      "Isolation": "3000 VDC (intra-module)",
+      "Power Supply": "10-30 V DC",
+      "Power Consumption": "1.1 W",
+      "Dimensions (W x L x H)": "123 x 72 x 35 mm",
+      "Mounting": "DIN rail",
+      "Operating Temperature": "-25 to +75 °C",
+      "Application": "Multi-channel temperature monitoring and data acquisition"
+    },
+    "slug": "6-channel-rtd-input-to-rs-485-converter"
+  },
+  {
+    "id": 85,
+    "name": "8-Channel Analog Input Module to RS-485 Converter module",
+    "category": "General Instruments",
+    "brand": "ICP DAS",
+    "price": "PKR 7,000",
+    "images": [
+      "images/GENERAL_INSTRUMENTS/icpdas-i-7017/1.webp"
+    ],
+    "shortDesc": "ICP DAS I-7017 8-channel analog input data acquisition module with RS-485 (DCON) interface, supporting voltage and current inputs.",
+    "description": "The ICP DAS I-7017 is an 8-channel analog input module for measuring voltage and current signals from sensors and transmitters. It supports ±10 V, ±5 V, ±1 V, ±500 mV and ±150 mV voltage ranges and ±20 mA current input. It can be wired as 8 differential channels, or as 6 differential and 2 single-ended channels using a jumper. It has 16-bit resolution, 3000 VDC intra-module isolation and open-wire detection for 4-20 mA signals. It communicates over RS-485 using the DCON protocol and connects to a PC, PLC or SCADA system through a suitable RS-485 converter. The compact DIN-rail design suits control panels and remote monitoring. Check the input range and baud rate set on the module before use.",
+    "features": [
+      "8 analog input channels (8 differential, or 6 differential + 2 single-ended)",
+      "Voltage ranges: ±150 mV, ±500 mV, ±1 V, ±5 V and ±10 V",
+      "±20 mA current input",
+      "16-bit resolution",
+      "±35 VDC overvoltage protection",
+      "Open-wire detection for 4-20 mA signals",
+      "RS-485 interface with DCON protocol, 1200-115200 bps",
+      "3000 VDC intra-module isolation and dual watchdog",
+      "Wide operating temperature range of -25 to +75 °C",
+      "DIN-rail mounting"
+    ],
+    "specs": {
+      "Model": "I-7017",
+      "Type": "8-Channel Analog Input Module",
+      "Brand": "ICP DAS",
+      "Input Channels": "8 differential, or 6 differential + 2 single-ended (jumper selectable)",
+      "Voltage Input Ranges": "±150 mV, ±500 mV, ±1 V, ±5 V, ±10 V",
+      "Current Input Range": "±20 mA",
+      "Resolution": "16-bit",
+      "Sampling Rate": "10 Hz (normal mode)",
+      "Overvoltage Protection": "±35 VDC",
+      "Common Mode Voltage Protection": "±15 VDC",
+      "Communication": "RS-485, DCON protocol",
+      "Data Format": "N, 8, 1",
+      "Baud Rate": "1200-115200 bps",
+      "Isolation": "3000 VDC (intra-module)",
+      "Dimensions (L x W x H)": "120 x 72 x 33 mm",
+      "Operating Temperature": "-25 to +75 °C",
+      "Storage Temperature": "-40 to +85 °C",
+      "Application": "Analog signal monitoring and data acquisition from sensors and transmitters"
+    },
+    "slug": "8-channel-analog-input-module-to-rs-485-converter-module"
   }
 ]
